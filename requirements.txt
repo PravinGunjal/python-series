@@ -1,1 +1,17 @@
 numpy
+pandas
+lxml
+html5lib
+beautifulsoup4
+requests
+openpyxl
+matplotlib
+ipympl
+ipywidgets
+seaborn
+scikit-learn
+imblearn
+category_encoders
+tensor
+torch
+torchvision
